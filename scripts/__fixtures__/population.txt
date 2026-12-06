@@ -1,0 +1,4 @@
+CD_REFNIS|TX_DESCR_NL|TX_DESCR_FR|CD_DSTR_REFNIS|TX_ADM_DSTR_DESCR_NL|TX_ADM_DSTR_DESCR_FR|CD_PROV_REFNIS|TX_PROV_DESCR_NL|TX_PROV_DESCR_FR|CD_RGN_REFNIS|TX_RGN_DESCR_NL|TX_RGN_DESCR_FR|CD_SEX|CD_NATLTY|TX_NATLTY_NL|TX_NATLTY_FR|CD_CIV_STS|TX_CIV_STS_NL|TX_CIV_STS_FR|CD_AGE|MS_POPULATION
+24041|Hoegaarden|Hoegaarden|24000|Arrondissement Leuven|Arrondissement de Louvain|20001|Provincie Vlaams-Brabant|Province du Brabant flamand|02000|Vlaams Gewest|Région flamande|F|BEL|Belgen|Belges|1|Ongehuwd|Célibataire|3|10
+24041|Hoegaarden|Hoegaarden|24000|Arrondissement Leuven|Arrondissement de Louvain|20001|Provincie Vlaams-Brabant|Province du Brabant flamand|02000|Vlaams Gewest|Région flamande|M|ETR|Niet-Belgen|Non-Belges|2|Gehuwd|Marié|42|5
+24041|Hoegaarden|Hoegaarden|24000|Arrondissement Leuven|Arrondissement de Louvain|20001|Provincie Vlaams-Brabant|Province du Brabant flamand|02000|Vlaams Gewest|Région flamande|M|BEL|Belgen|Belges|2|Gehuwd|Marié|101|1
