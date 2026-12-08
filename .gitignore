@@ -1,0 +1,31 @@
+# Nuxt
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# dependencies
+node_modules
+
+# logs
+logs
+*.log
+
+# misc
+.DS_Store
+.fleet
+.idea
+
+# env files
+.env
+.env.*
+!.env.example
+
+# full dataset, made by `pnpm data`
+data/statbel.json
+
+# agent notes
+AGENTS.md
+CLAUDE.md

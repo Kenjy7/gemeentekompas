@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f6f8;
+  --card: #ffffff;
+  --ink: #15202b;
+  --muted: #5d6b79;
+  --line: #e2e6eb;
+  --accent: #2b5fd9;
+  --accent-soft: #e6edfc;
+  --region: #d97706;
+  --belgium: #64748b;
+  --men: #6c8fe0;
+  --women: #e07a8a;
+  --up: #b42318;
+  --down: #0f7a4d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1318;
+    --card: #151c23;
+    --ink: #e8edf2;
+    --muted: #94a3b2;
+    --line: #26313c;
+    --accent: #7aa2ff;
+    --accent-soft: #1b2a4a;
+    --region: #f5a524;
+    --belgium: #94a3b8;
+    --men: #6f93ea;
+    --women: #ec8a9a;
+    --up: #f28b82;
+    --down: #5fd3a1;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-region: var(--region);
+  --color-belgium: var(--belgium);
+  --color-men: var(--men);
+  --color-women: var(--women);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
